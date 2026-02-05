@@ -1,4 +1,8 @@
-# CFG Assignment 03
+# SQL Product Management Database
+
+This project is part of the Data Science & Machine Learning/AI course by Code First Girls.
+Assignment 2 – SQL Database.
+
 ## Creative Scenario: Clothing Store Database
 
 I want to help a women’s clothing store organize its products, categories, and sizes so it’s easy to find and manage each item. To do this, I’ll create a database with three tables: Categories (types of clothing), Sizes (available sizes), and Products (including price, category, size, and active status).
@@ -59,6 +63,7 @@ In this project, some in built and aggregate functions and constraints were used
 - CURRENT_DATE: In-built function to automatically sets the current date when inserting a new product.
 - SUM(): Aggregate function to add up the total quantity of items per category.
 - AVG(): Aggregate function to Calculate the average price for each category.
+
 
 
 
