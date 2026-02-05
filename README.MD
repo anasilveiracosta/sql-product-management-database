@@ -1,6 +1,7 @@
 # SQL Product Management Database
 
 This project is part of the Data Science & Machine Learning/AI course by Code First Girls.
+
 Assignment 2 – SQL Database.
 
 ## Creative Scenario: Clothing Store Database
@@ -62,6 +63,7 @@ In this project, some in built and aggregate functions and constraints were used
 - CURRENT_DATE: In-built function to automatically sets the current date when inserting a new product.
 - SUM(): Aggregate function to add up the total quantity of items per category.
 - AVG(): Aggregate function to Calculate the average price for each category.
+
 
 
 
