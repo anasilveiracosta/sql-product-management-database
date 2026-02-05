@@ -5,10 +5,9 @@ Assignment 2 – SQL Database.
 
 ## Creative Scenario: Clothing Store Database
 
-I want to help a women’s clothing store organize its products, categories, and sizes so it’s easy to find and manage each item. To do this, I’ll create a database with three tables: Categories (types of clothing), Sizes (available sizes), and Products (including price, category, size, and active status).
+I developed a database (clothing_store_database.sql) to help a women’s clothing store organize its products, categories, and sizes, making it easy to find and manage each item. The database includes three tables: Categories (types of clothing), Sizes (available sizes), and Products (including price, category, size, and active status).
 
-Each product will be linked to a specific category and size, which prevents data duplication and makes catalog management easier.
-With this database, we’ll be able to do things like list all active products by category or size, calculate the average price per category, count how many active products exist in each category, and update prices for promotions.
+Each product is linked to a specific category and size, which prevents data duplication and makes catalog management easier. With this database, it is possible to list all active products by category or size, calculate the average price per category, count how many active products exist in each category, and update prices for promotions.
 
 ###  <u>Database Overview</u>
 The database includes the following main tables:
@@ -63,6 +62,7 @@ In this project, some in built and aggregate functions and constraints were used
 - CURRENT_DATE: In-built function to automatically sets the current date when inserting a new product.
 - SUM(): Aggregate function to add up the total quantity of items per category.
 - AVG(): Aggregate function to Calculate the average price for each category.
+
 
 
 
